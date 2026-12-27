@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+.DS_Store
+*.zip
+
+# Plotly.js, copied from the installed plotly package on first start
+static/vendor/

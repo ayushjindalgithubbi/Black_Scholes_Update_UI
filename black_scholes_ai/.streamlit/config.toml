@@ -1,0 +1,90 @@
+# Colours here mirror components/theme.py (checked by tests/test_theme.py).
+
+[theme]
+base = "light"
+primaryColor = "#0F736D"
+backgroundColor = "#F7F5EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172B4D"
+linkColor = "#0F736D"
+borderColor = "#E5E7EB"
+greenColor = "#16865D"
+redColor = "#C04545"
+yellowColor = "#7F6230"
+yellowTextColor = "#5E4822"
+yellowBackgroundColor = "#FBF6EA"
+blueColor = "#148A83"
+blueTextColor = "#0F736D"
+blueBackgroundColor = "#E9F4F2"
+redBackgroundColor = "#FCF0EF"
+grayColor = "#667085"
+font = "Commissioner, 'Segoe UI', system-ui, sans-serif"
+headingFont = "Commissioner, 'Segoe UI', system-ui, sans-serif"
+baseFontSize = 15
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+dataframeBorderColor = "#E5E7EB"
+dataframeHeaderBackgroundColor = "#FBFAF6"
+dataframeHeaderTextColor = "#667085"
+paddingTop = "1.25rem"
+paddingBottom = "4rem"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FBFAF6"
+borderColor = "#E5E7EB"
+paddingTop = "0"
+paddingBottom = "2rem"
+
+# Fonts are bundled in static/fonts, so the app looks the same offline. Both are SIL Open Font License.
+[[theme.fontFaces]]
+family = "Commissioner"
+url = "app/static/fonts/commissioner-latin.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+20AC, U+2122, U+2212"
+
+[[theme.fontFaces]]
+family = "Commissioner"
+url = "app/static/fonts/commissioner-latin-ext.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+0100-0130, U+0132-0151, U+0154-024F, U+0259, U+1E00-1EFF, U+20A0-20AB, U+20AD-20C0"
+
+[[theme.fontFaces]]
+family = "Commissioner"
+url = "app/static/fonts/commissioner-greek.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+0370-03FF"
+
+[[theme.fontFaces]]
+family = "Commissioner"
+url = "app/static/fonts/commissioner-symbols.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+2070-209F, U+2190-2199, U+2202, U+221A, U+221E, U+2248, U+2260, U+2264-2265"
+
+[[theme.fontFaces]]
+family = "STIX Two Text"
+url = "app/static/fonts/stix-two-italic-latin.woff2"
+weight = "400 700"
+style = "italic"
+unicodeRange = "U+0020-007E, U+00A0-00FF, U+2013-2014, U+2018-2019, U+2212"
+
+[[theme.fontFaces]]
+family = "STIX Two Text"
+url = "app/static/fonts/stix-two-italic-greek.woff2"
+weight = "400 700"
+style = "italic"
+unicodeRange = "U+0370-03FF"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+enableStaticServing = true

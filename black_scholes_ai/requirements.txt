@@ -1,0 +1,11 @@
+# Tested on Python 3.11, 3.12 and 3.13 (fresh virtual environments, all tests passing).
+# numpy and scipy are pinned to the newest releases that still support Python 3.11.
+streamlit==1.69.0
+plotly==7.3.0
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.6
+yfinance==1.9.0
+requests==2.34.2
+python-dotenv==1.2.4
+pytest==9.2.0
